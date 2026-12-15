@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "version": "1.3.5",
-  "title": "CTYARK Portable v1.3.5",
-  "publishedAt": "2026-12-15T08:46:30Z",
-  "url": "https://pub-86e6a4e76e994ef18c9e5fd3d6d2dc13.r2.dev/CTYARK-Portable-1.3.5.zip",
-  "urls": ["https://pub-86e6a4e76e994ef18c9e5fd3d6d2dc13.r2.dev/CTYARK-Portable-1.3.5.zip", "https://github.com/CTYARK/CTYARK/releases/download/v1.3.5/CTYARK-Portable-1.3.5.zip"],
-  "sha256": "3add5e1c2c82dabe28186d4557ca6be3565f85f18de4bf20bfba95a7c9dfd3b5",
-  "size": 3728548,
+  "version": "1.3.6",
+  "title": "CTYARK Portable v1.3.6",
+  "publishedAt": "2026-12-15T08:51:47Z",
+  "url": "https://pub-86e6a4e76e994ef18c9e5fd3d6d2dc13.r2.dev/CTYARK-Portable-1.3.6.zip",
+  "urls": ["https://pub-86e6a4e76e994ef18c9e5fd3d6d2dc13.r2.dev/CTYARK-Portable-1.3.6.zip", "https://github.com/CTYARK/CTYARK/releases/download/v1.3.6/CTYARK-Portable-1.3.6.zip"],
+  "sha256": "050b693ca7b2b4190524ef2984ebd02a818527c92154e743689c7536a6052cec",
+  "size": 3729013,
   "force": true,
   "notes": "",
-  "pageUrl": "https://github.com/CTYARK/CTYARK/releases/tag/v1.3.5"
+  "pageUrl": "https://github.com/CTYARK/CTYARK/releases/tag/v1.3.6"
 }
