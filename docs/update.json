@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "version": "1.3.0",
+  "title": "",
+  "publishedAt": "2026-12-15T07:10:31Z",
+  "url": "https://github.com/CTYARK/CTYARK/releases/download/CTYARK-Portable-1.3.0/CTYARK-Portable-1.3.0.zip",
+  "sha256": "8db73f594b5910a4449de143b9ce42f797c12d11c2e0f7f9764659524faa1670",
+  "size": 3727349,
+  "force": false,
+  "notes": "更新功能改造（方案A）：无需 GitHub 账号/Token，从静态 update.json 检查更新；修复 GitHub API 限流/Release 缺少校验文件导致的更新失效；下载支持断点续传、SHA-256 校验；安装支持安全解压、失败回滚并自动重启。",
+  "pageUrl": "https://github.com/CTYARK/CTYARK/releases/tag/CTYARK-Portable-1.3.0"
+}
